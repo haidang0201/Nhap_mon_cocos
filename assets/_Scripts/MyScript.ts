@@ -6,9 +6,11 @@ export class MyScript extends Component {
     start() {
 
     }
-
+    ///fewbgnbdnjejg
+    //demo code
     update(deltaTime: number) {
         
     }
 }
-
+
+
